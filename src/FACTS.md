@@ -6,7 +6,7 @@ Every page on this site must agree with this sheet. Nothing here may be contradi
 - **Name:** West Alexandria Dental Care
 - **Legal entity:** Virginia Family Dental Group PLLC
 - **Tagline:** Complete care. One dental home.
-- **Type:** Comprehensive family, restorative and cosmetic general dental office. Two general dentists. New office, planned opening October 2026, now accepting new patients.
+- **Type:** Comprehensive family, restorative and cosmetic general dental office. Two general dentists. New office, now accepting new patients. Do not mention the October 2026 opening date on the site (removed Dec 23 2026 at Kathim's request).
 - **Phone:** 703-263-8719 (write it exactly like this)
 - **Email:** info@westalexandriadentalcare.com (office inbox; the contact form on /contact/ sends here)
 - **Address:** Bradlee Office Building, 3543 W. Braddock Road, Suite E1, Alexandria, VA 22302

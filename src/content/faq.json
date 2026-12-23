@@ -18,7 +18,7 @@
         },
         {
           "q": "Are you accepting new patients?",
-          "a": "Yes. We are a new office, opening in October 2026, and we are scheduling new patients now for check-ups, cleanings, specific problems and second opinions. You can {{book}} at any hour, or call {{phone}} during our hours and we will find a time with you."
+          "a": "Yes. We are a new office and we are scheduling new patients now for check-ups, cleanings, specific problems and second opinions. You can {{book}} at any hour, or call {{phone}} during our hours and we will find a time with you."
         },
         {
           "q": "Can I book online, or do I have to call?",

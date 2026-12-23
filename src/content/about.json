@@ -6,12 +6,12 @@
   "meta_description": "A new family dental office in the Bradlee Office Building off I-395 in West Alexandria: two general dentists, seven-day hours, four languages.",
   "eyebrow": "About the practice",
   "h1": "About West Alexandria Dental Care",
-  "intro": "We are a new family dental office in the Bradlee Office Building, just off I-395, opening in October 2026. Two general dentists under one roof, open seven days a week from early morning. This page is the plain version of who we are, why the office is set up this way, and what happens when you come in.",
+  "intro": "We are a new family dental office in the Bradlee Office Building, just off I-395. Two general dentists under one roof, open seven days a week from early morning. This page is the plain version of who we are, why the office is set up this way, and what happens when you come in.",
   "icon": "family",
   "facts": [
     {
-      "label": "Opening",
-      "value": "October 2026"
+      "label": "New patients",
+      "value": "Welcome now"
     },
     {
       "label": "Dentists",
@@ -150,7 +150,7 @@
     {
       "type": "callout",
       "tone": "info",
-      "heading": "Opening October 2026, scheduling now",
+      "heading": "Scheduling new patients now",
       "body": "We are booking first visits now for a new dental home in West Alexandria, including the early, evening and weekend slots that are hardest to fit around work and school. Book online any time, or call 703-263-8719.",
       "cta": {
         "label": "Book online",

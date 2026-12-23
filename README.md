@@ -33,7 +33,7 @@ Both commands use only what ships with macOS (Python 3) and Node. Nothing to ins
 
 **Hours, phone, address, announcement bar, insurance list** → `src/site.json`, then rebuild. The live "Open now" status, the hours tables, the footer, the structured data and the contact page all read from it.
 
-**Turn off the "Opening October 2026" bar** → change `"announcement"` in `site.json` to e.g. `"Now open · Welcoming new patients"`.
+**Change the announcement bar** → edit `"announcement"` in `site.json` (currently `"Now accepting new patients"`; the "Opening October 2026" wording was removed in December 2026).
 
 **Edit a page's words** → open its JSON in `src/content/`, edit, run `python3 src/validate.py path/to/file.json`, rebuild.
 

@@ -660,7 +660,7 @@ def render_landing(c):
 # --------------------------------------------------------------------------- custom pages
 
 HOME_FAQ = [
-    {"q": "Are you accepting new patients?", "a": "Yes. West Alexandria Dental Care is welcoming new patients for our October 2026 opening. Book online at any hour, or call 703-263-8719 and the team will find a time that fits, including evenings and weekends."},
+    {"q": "Are you accepting new patients?", "a": "Yes. West Alexandria Dental Care is welcoming new patients. Book online at any hour, or call 703-263-8719 and the team will find a time that fits, including evenings and weekends."},
     {"q": "Do you see both adults and children?", "a": "Yes. This is a comprehensive family office for every stage of life, from a child's first visit to implants and dentures for grandparents, with records in one place so care stays joined up."},
     {"q": "Which insurance plans do you accept?", "a": "Aetna, Ameritas, Blue Cross Blue Shield, Cigna, Delta Dental, DentaQuest, Guardian, Humana, Liberty Dental, MetLife, Principal, United Concordia, UnitedHealthcare, Medicare and Virginia Medicaid. Participation and benefits vary by employer and plan, so send us your card through the registration page or bring it along and we will check your benefits before anything starts."},
     {"q": "What if I feel anxious about dental care?", "a": "Tell us when you book. We plan a slower, step-by-step visit, agree a signal to pause, and offer nitrous oxide and other sedation options after an individual health review. A first visit can be just a conversation."},
