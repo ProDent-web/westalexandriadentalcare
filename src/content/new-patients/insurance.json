@@ -3,7 +3,7 @@
   "type": "info",
   "title": "Insurance We Accept",
   "meta_title": "Insurance We Accept in Alexandria, VA | West Alexandria Dental Care",
-  "meta_description": "West Alexandria Dental Care accepts Aetna, Ameritas, Delta Dental, Humana, Cigna, MetLife and Virginia Medicaid.",
+  "meta_description": "West Alexandria Dental Care accepts Delta Dental, Aetna, Cigna, MetLife, Guardian, UnitedHealthcare, Blue Cross Blue Shield, Medicare, Virginia Medicaid and more.",
   "eyebrow": "New patients",
   "h1": "Dental insurance we accept in West Alexandria",
   "intro": "Dental insurance is simpler than medical insurance in one way and harder in another: the plans are smaller, but the fine print varies more from one employer to the next. Here is which plans we accept, how we verify yours, and what you will have in writing before anything is scheduled.",
@@ -11,7 +11,7 @@
   "facts": [
     {
       "label": "Plans accepted",
-      "value": "Seven, including Medicaid"
+      "value": "14 carriers, plus Medicaid"
     },
     {
       "label": "Benefits checked",
@@ -29,7 +29,7 @@
   "sections": [
     {
       "type": "cards",
-      "heading": "The seven plans we accept",
+      "heading": "The plans we accept",
       "items": [
         {
           "title": "Aetna",
@@ -40,20 +40,53 @@
           "body": "Group dental coverage through employers and associations. Send the card and we confirm your remaining benefits directly."
         },
         {
-          "title": "Delta Dental",
-          "body": "More than one Delta network exists. The one named on your card, not the logo, decides how your benefits apply here."
-        },
-        {
-          "title": "Humana",
-          "body": "Sold alone and alongside Humana medical and Medicare plans. If yours comes with one of those, bring that card too."
+          "title": "Blue Cross Blue Shield",
+          "body": "Blue Cross Blue Shield plans carry different names depending on where the plan was issued. Send the card and we confirm how yours works at this office."
         },
         {
           "title": "Cigna",
           "body": "Employer plans with more than one network option. We confirm which one yours uses and your share in each category."
         },
         {
+          "title": "Delta Dental",
+          "body": "More than one Delta network exists. The one named on your card, not the logo, decides how your benefits apply here."
+        },
+        {
+          "title": "DentaQuest",
+          "body": "Administers Virginia's Medicaid dental program and the dental benefit in some Medicare Advantage and other plans. The program named on your card is what we check."
+        },
+        {
+          "title": "Guardian",
+          "body": "Group dental coverage offered through many employers. We confirm the network named on your card and your share for each kind of care."
+        },
+        {
+          "title": "Humana",
+          "body": "Sold alone and alongside Humana medical and Medicare plans. If yours comes with one of those, bring that card too."
+        },
+        {
+          "title": "Liberty Dental",
+          "body": "Dental benefits that come through some employers, individual plans and health plans. Send the card and we confirm which Liberty plan you have."
+        },
+        {
           "title": "MetLife",
           "body": "Coverage through many employers. The plan year and the unused part of your annual maximum are what we ask about first."
+        },
+        {
+          "title": "Principal",
+          "body": "Group dental coverage that comes through an employer. We check your deductible, any waiting periods and what is left of your annual maximum."
+        },
+        {
+          "title": "United Concordia",
+          "body": "Dental plans sold through employers and directly to individuals and families. We confirm which United Concordia plan you have and how it applies here."
+        },
+        {
+          "title": "UnitedHealthcare",
+          "body": "Dental plans through employers, individual coverage and some Medicare Advantage plans. We confirm which network your card names and your share of each visit."
+        },
+        {
+          "title": "Medicare",
+          "body": "Original Medicare does not cover routine dental care, but many Medicare Advantage plans include a dental benefit. Bring the plan card and we check what yours covers.",
+          "href": "/general-dentistry/dental-care-for-seniors/"
         },
         {
           "title": "Virginia Medicaid",

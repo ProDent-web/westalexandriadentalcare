@@ -114,7 +114,7 @@
       "type": "callout",
       "tone": "note",
       "heading": "New to the area?",
-      "body": "The office is in the Bradlee Office Building, 3543 W. Braddock Road, Suite E1, just off I-395 at the King Street exit, with free parking around the building. If a move to Alexandria came with a new dental plan, upload a photo of the card through the {{forms}} and we will check your benefits before you arrive. We accept Aetna, Ameritas, Delta Dental, Humana, Cigna, MetLife and Virginia Medicaid; if yours is not listed, call {{phone}} and we will look.",
+      "body": "The office is in the Bradlee Office Building, 3543 W. Braddock Road, Suite E1, just off I-395 at the King Street exit, with free parking around the building. If a move to Alexandria came with a new dental plan, upload a photo of the card through the {{forms}} and we will check your benefits before you arrive. We accept Aetna, Ameritas, Blue Cross Blue Shield, Cigna, Delta Dental, DentaQuest, Guardian, Humana, Liberty Dental, MetLife, Principal, United Concordia, UnitedHealthcare, Medicare and Virginia Medicaid; if yours is not listed, call {{phone}} and we will look.",
       "cta": {
         "label": "Directions and parking",
         "href": "/contact/"

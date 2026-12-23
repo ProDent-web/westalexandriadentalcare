@@ -99,7 +99,7 @@
       "type": "callout",
       "tone": "info",
       "heading": "Medicare and dental",
-      "body": "Original Medicare does not cover routine dental care, but many Medicare Advantage plans include dental benefits that vary a great deal. Bring your plan card and we will check what it covers here before you book. We also accept Virginia Medicaid and the PPO plans listed on our insurance page.",
+      "body": "Original Medicare does not cover routine dental care, but many Medicare Advantage plans include dental benefits that vary a great deal. Bring your plan card and we will check what it covers here before you book. We accept Medicare plans with a dental benefit, Virginia Medicaid and the other plans listed on our insurance page.",
       "cta": {
         "label": "Insurance we accept",
         "href": "/new-patients/insurance/"
