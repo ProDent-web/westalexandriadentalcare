@@ -11,7 +11,7 @@
   "facts": [
     {
       "label": "Plans accepted",
-      "value": "14 carriers, plus Medicaid"
+      "value": "14 carriers, Medicaid & more"
     },
     {
       "label": "Benefits checked",
@@ -92,6 +92,10 @@
           "title": "Virginia Medicaid",
           "body": "Dental benefits for children and adults, depending on eligibility category, and rarer than it should be at family practices in Northern Virginia. We confirm your coverage ahead of time.",
           "href": "/new-patients/medicaid/"
+        },
+        {
+          "title": "& more",
+          "body": "This list is not every plan we work with. Call {{phone}} or upload your card through the {{forms}} and we will check how yours works here."
         }
       ]
     },

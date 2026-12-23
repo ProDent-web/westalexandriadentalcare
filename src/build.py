@@ -776,7 +776,7 @@ def render_home():
 <section class="section section--paper">
   <div class="container">
     <div class="section__head section__head--row reveal"><div><span class="eyebrow">Insurance &amp; new patients</span><h2>Yes, we accept insurance. We also help you understand it.</h2><p class="lede">Dental benefits should make care easier, not more confusing. Complete your registration online, upload a photo of your card, and our team will verify your benefits and explain the next step before your visit.</p></div>{btn("Complete patient paperwork", "forms", "primary", "arrow-up-right")}</div>
-    <div class="plans reveal-stagger">{plans}<a class="plan" href="/new-patients/insurance/" style="justify-content:space-between">Don't see your plan? {icon("arrow-right")}</a></div>
+    <div class="plans reveal-stagger">{plans}<a class="plan" href="/new-patients/insurance/" style="justify-content:space-between">&amp; more. Ask about yours {icon("arrow-right")}</a></div>
     <p class="small muted" style="margin-top:18px">Network participation and benefits vary by employer and plan. <a href="/new-patients/understanding-dental-insurance/">How dental insurance actually works →</a> · <a href="/new-patients/no-insurance/">No insurance?</a></p>
   </div>
 </section>"""
